@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-14T09:52:00+00:00",
+  "_captured_run_id": "r_a72bedf87acf4491a4a8e0a4413fbb7d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote speed_date_men (100 rows, 59 columns).",
+    "NOTE: 90 duplicate observations were deleted.",
+    "NOTE: Wrote signup_men (10 rows, 10 columns).",
+    "NOTE: PROC CLUSTER: 10 observations, 1 variables clustered using Centroid method",
+    "NOTE: PROC TREE: Extracted 4 clusters using Python/scipy"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
