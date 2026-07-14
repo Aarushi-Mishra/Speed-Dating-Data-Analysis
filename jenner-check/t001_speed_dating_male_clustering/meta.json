@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_speed_dating_male_clustering",
+  "source_file": "Speed_dating_male_clustering.sas",
+  "source_blob_sha": "c21ee79ae9753c10f06fc6e66e0495c95cde72aa",
+  "source_commit": "7369fd3e8f0c7874a95d060c725b6679ce8ed471",
+  "notes": "Full clustering analysis of male speed-dating signup preferences, verbatim from the author's script: a DATA step that sums the six attribute scores and drops columns via variable-list ranges, PROC SORT nodupkey to one row per participant, then PROC CLUSTER (centroid, CCC, pseudo) -> PROC TREE (n=4) -> PROC FREQ -> PROC MEANS. The only edit vs. upstream: the author's PROC IMPORT of an absolute-path CSV is replaced by an inline DATALINES read of the same rows, keeping all 59 columns in order so the '--' variable-list drops resolve identically; this makes the bundle self-contained so the source-only runner can reproduce it. Sample rows are drawn from the author's own speeddating100ptwavesMen.csv; the autoexec obs=100 cap yields 10 unique participants for clustering. Deterministic across repeated POSTs."
+}

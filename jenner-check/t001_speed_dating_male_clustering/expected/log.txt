@@ -1,0 +1,54 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T020019Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA speed_date_men
+
+NOTE: Processing inline DATALINES (120 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote speed_date_men (100 rows, 59 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=speed_date_men
+
+NOTE: PROC PRINT completed: 20 observations printed, 59 variables
+NOTE: DATA signup_men_dup
+
+
+NOTE: Read 100 rows from speed_date_men.
+NOTE: Wrote signup_men_dup (100 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=signup_men_dup
+
+NOTE: PROC PRINT completed: 100 observations printed, 10 variables
+NOTE: PROC SORT data=signup_men_dup
+
+NOTE: 90 duplicate observations were deleted.
+NOTE: Read 100 rows from signup_men_dup.
+NOTE: Wrote signup_men (10 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=signup_men
+
+NOTE: PROC PRINT completed: 10 observations printed, 10 variables
+NOTE: PROC CLUSTER data=signup_men method=Centroid
+
+NOTE: Using native Rust for hierarchical clustering
+NOTE: ODS plot written: cluster_dendrogram.spec.json
+NOTE: PROC CLUSTER ODS Graphics generated.
+NOTE: PROC CLUSTER: 10 observations, 1 variables clustered using Centroid method
+NOTE: PROC TREE data=men1
+
+NOTE: PROC TREE dendrogram SVG generated.
+NOTE: PROC TREE: Extracted 4 clusters using Python/scipy
+NOTE: PROC SORT data=mencluster
+
+NOTE: Read 10 rows from mencluster.
+NOTE: Wrote mencluster (10 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
